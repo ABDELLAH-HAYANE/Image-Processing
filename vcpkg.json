@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "tp-ar",
+  "description": "An Augmented Reality application built incrementally",
+  "license": "MPL-2.0",
+  "dependencies": [
+    {
+      "name": "opencv4",
+      "default-features": true
+    },
+  ]
+}

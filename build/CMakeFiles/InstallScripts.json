@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/mac/Downloads/tpTI-v2026.1-2.0-rc5/build/cmake_install.cmake",
+		"/Users/mac/Downloads/tpTI-v2026.1-2.0-rc5/build/src/cmake_install.cmake",
+		"/Users/mac/Downloads/tpTI-v2026.1-2.0-rc5/build/src/tp/cmake_install.cmake",
+		"/Users/mac/Downloads/tpTI-v2026.1-2.0-rc5/build/src/tutorials/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
